@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agro-ALIMADA | Accueil</title>
+  <meta name="description" content="Vendez vos livres numériques (PDF) facilement. Site statique rapide, responsive, avec commande WhatsApp.">
+  <meta name="keywords" content="livres PDF, e-book, boutique, Madagascar, MVola, Orange Money, Airtel Money, WhatsApp">
+  <meta property="og:title" content="Agro-ALIMADA">
+  <meta property="og:description" content="Vendez vos e‑books facilement. Commande en 1 clic via WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">📚</span>
+        <a href="#" class="brand-name">Agro-ALIMADA</a>
+      </div>
+      <nav class="nav">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Vendez vos e‑books, simplement.</h1>
+          <p>Un site rapide, gratuit à héberger, avec des commandes directes sur WhatsApp. Idéal pour débuter sans budget.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#catalogue">Voir le catalogue</a>
+            <a class="btn ghost" href="#contact">Besoin d'aide ?</a>
+          </div>
+          <ul class="hero-points">
+            <li>⚡ Déploiement gratuit (GitHub Pages / Netlify)</li>
+            <li>📱 100% responsive</li>
+            <li>💬 Commande via WhatsApp en 1 clic</li>
+          </ul>
+        </div>
+        <div class="hero-card" role="img" aria-label="Illustration d'une bibliothèque de livres numériques">
+          <div class="mockup">
+            <div class="mockup-bar"></div>
+            <div class="mockup-body">
+              <div class="shelf"></div>
+              <div class="shelf"></div>
+              <div class="shelf"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogue" class="section">
+      <div class="container">
+        <h2>Catalogue</h2>
+        <p class="muted">Ajoutez vos produits dans le code (section <code>#catalogue</code>). Remplacez l'image, le titre, la description et le prix.</p>
+        <div class="grid cards">
+          <!-- PRODUCT CARD EXAMPLE -->
+          <article class="card">
+            <img src="images/ebook-1.jpg" alt="Couverture e‑book Gagner 500€/mois avec l’IA" class="card-img">
+            <div class="card-body">
+              <h3 class="card-title">Gagner 500€/mois avec l’IA</h3>
+              <p class="card-text">Guide complet pour démarrer et monétiser des micro‑services IA.</p>
+              <div class="price-row">
+                <span class="price" data-price="25000">25 000 Ar</span>
+                <button class="btn small" data-buy data-product="Gagner 500€/mois avec l’IA" data-price="25000">Commander sur WhatsApp</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/ebook-2.jpg" alt="Couverture e‑book Créer un business en ligne sans capital" class="card-img">
+            <div class="card-body">
+              <h3 class="card-title">Business en ligne sans capital</h3>
+              <p class="card-text">Plan d'action sur 30 jours pour lancer votre activité.</p>
+              <div class="price-row">
+                <span class="price" data-price="20000">20 000 Ar</span>
+                <button class="btn small" data-buy data-product="Business en ligne sans capital" data-price="20000">Commander sur WhatsApp</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/ebook-3.jpg" alt="Couverture e‑book Lancer un E‑commerce en dropshipping avec l’IA" class="card-img">
+            <div class="card-body">
+              <h3 class="card-title">Dropshipping avec l’IA</h3>
+              <p class="card-text">Tout ce qu’il faut pour démarrer et automatiser.</p>
+              <div class="price-row">
+                <span class="price" data-price="30000">30 000 Ar</span>
+                <button class="btn small" data-buy data-product="Dropshipping avec l’IA" data-price="30000">Commander sur WhatsApp</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="muted note">💡 Astuce : ajoutez autant de cartes que nécessaire en dupliquant le bloc <code>&lt;article class="card"&gt;…</code>.</p>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container grid-3">
+        <div class="feature">
+          <h3>Paiement local</h3>
+          <p>Indiquez vos modes de paiement préférés (MVola, Orange Money, Airtel Money) après commande.</p>
+        </div>
+        <div class="feature">
+          <h3>Livraison rapide</h3>
+          <p>Envoyez vos PDF par e‑mail ou lien de téléchargement une fois le paiement confirmé.</p>
+        </div>
+        <div class="feature">
+          <h3>Support</h3>
+          <p>Répondez aux clients directement sur WhatsApp pour gagner du temps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Comment se passe la commande ?</summary>
+          <p>Le client clique sur « Commander sur WhatsApp », vous échangez, il paie (MVola/Orange Money/Airtel Money), puis vous envoyez le PDF.</p>
+        </details>
+        <details>
+          <summary>Puis‑je ajouter plus de produits ?</summary>
+          <p>Oui, dupliquez une carte produit dans le code et mettez à jour l'image, le titre, la description et le prix.</p>
+        </details>
+        <details>
+          <summary>Comment changer mon numéro WhatsApp ?</summary>
+          <p>Dans <code>script.js</code>, remplacez <code>WHATSAPP_NUMBER</code> par votre numéro au format international sans « + » (ex : 2613XXXXXXXX).</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2>Contact</h2>
+        <p>Des questions ? Écrivez‑nous sur WhatsApp ou par e‑mail.</p>
+        <div class="cta-row">
+          <a class="btn primary" id="whatsapp-contact" href="#" rel="noopener">Écrire sur WhatsApp</a>
+          <a class="btn ghost" href="mailto:contact@agro-alimada.com">contact@agro-alimada.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Agro-ALIMADA — Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#" aria-label="Conditions générales de vente">CGV</a>
+        <a href="#" aria-label="Politique de confidentialité">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
